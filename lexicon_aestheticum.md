@@ -14,7 +14,7 @@ Ik ben een overdrijver. Mijn superlatieven kosten mij geloofwaardigheid, ook wan
 
 De dingen raken mij harder en specifieker dan ik in de huidige taal kan uitdrukken. Dat verheugt mij en het confronteert mij met een gemis. Geluiden, jazz en chaos zijn voor mij een vreemd hoofdkussen van rust. Katholieke kunst geeft mij de walging van haar context in het verleden. Aan het goud op het altaar is niets veranderd. Aan mijn weten wel.
 
-Ik sta daarin niet alleen. Elke generatie zoekt tekens voor wat de gewone taal niet draagt. In 1982 stelde Scott Fahlman [de smiley](https://www.cs.cmu.edu/~sef/sefSmiley.htm) voor, omdat geschreven tekst geen gezicht heeft. Turbotaal maakte in de jaren tachtig het gesprek vlugger. Het gemis is oud en de oplossingen zijn telkens nieuw.
+Ik sta daarin niet alleen. Elke generatie zoekt tekens voor wat de gewone taal niet draagt. In 1982 stelde Scott Fahlman op het digitale prikbord van zijn universiteit de smiley voor, om een grap van ernst te onderscheiden. Geschreven tekst heeft geen gezicht. Turbotaal maakte in de jaren tachtig het gesprek vlugger. Het gemis is oud en de oplossingen zijn telkens nieuw.
 
 Ik zoek geen woordenboek. Een woordenboek legt vast wat een woord betekent. Ik zoek een vorm waarin woorden kunnen ontstaan die een gesprek beginnen. De vorm sluit, zodat iedereen weet wat een combinatie is. De betekenis blijft open, zodat er iets te bespreken valt.
 
@@ -30,17 +30,17 @@ Een cijfer rangschikt. Het beschrijft niet. Tussen negenennegentig en honderd zo
 
 ## Spreken in een taal die niet de mijne is
 
-Yehudi Menuhin sprak [eerst Hebreeuws](https://encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/menuhin-sir-yehudi), en zijn eigenlijke taal was de viool. In andere talen zei hij opmerkelijk veel. Misschien kwam dat net doordat hij niet op vaste formules kon leunen. Wie over kunst spreekt, vertaalt altijd.
+Yehudi Menuhin sprak eerst Hebreeuws, en zijn eigenlijke taal was de viool. In andere talen zei hij opmerkelijk veel. Misschien kwam dat net doordat hij niet op vaste formules kon leunen. Wie over kunst spreekt, vertaalt altijd.
 
-Niemand kan in een ander kijken. Wittgenstein vergeleek het met [een kever in een doosje](https://web.stanford.edu/~paulsko/Wittgenstein293.html): iedereen heeft er een en ziet alleen de zijne. Toch werkt het woord. Mijn spraak wordt verstaanbaar via wat we wel delen, het werk en het lichaam.
+Niemand kan in een ander kijken. Wittgenstein vergeleek het met een kever in een doosje: iedereen heeft er een en ziet alleen de zijne. Toch werkt het woord. Mijn spraak wordt verstaanbaar via wat we wel delen, het werk en het lichaam.
 
 Dat gaat in drie stappen. Ik wijs aan wat er gebeurt: *de drummer valt net naast de tel*. Ik zeg wat het doet: *ik stop met tellen, mijn schouders zakken*. Dan pas komt het woord: *stilrumoer*. Een ander kan nu naar dezelfde drummer luisteren en ja zeggen, of nee. Verstaan worden is iets anders dan gelijk krijgen.
 
 ## Klaarduister
 
-Wij zeggen *clair-obscur* en *bas-reliëf*, alsof het Nederlands er geen woord voor had. Het had er mooie. Een oud kunstwoordenboek geeft [*helderdonker* en *klaarduister*](https://www.woorden.org/woord/clair-obscur). Schilders spraken van *licht en bruin*. Een bas-reliëf heette [*halfverheven werk*](https://www.woorden.org/woord/bas-reli%C3%ABf), en *verheven* is ook het woord voor het sublieme. Het beeld komt los uit de steen, en niet helemaal.
+Wij zeggen *clair-obscur* en *bas-reliëf*, alsof het Nederlands er geen woord voor had. Het had er mooie. Het kunstwoordenboek van Weiland geeft in 1858 *helderdonker* en *klaarduister*. Schilders spraken van *licht en bruin*. Een bas-reliëf heette *halfverheven werk*, en *verheven* is ook het woord voor het sublieme. Het beeld komt los uit de steen, en niet helemaal.
 
-*Licht en donker* is wat de zon doet. *Chiaroscuro* is [een verstandige schikking](https://hnanews.org/hnar/reviews/light-shade-dutch-flemish-art-history-chiaroscuro-art-theory-artistic-practice-netherlands-seventeenth-eighteenth-centuries-theorie-de-lart-1400/) van licht en schaduw, schreef Jacob Campo Weyerman in 1729. Het eerste is natuur, het tweede is kunst.
+*Licht en donker* is wat de zon doet. *Chiaroscuro* is een verstandige schikking van licht en schaduw, schreef Jacob Campo Weyerman in 1729. Het eerste is natuur, het tweede is kunst.
 
 Van zulke woorden leer ik drie dingen. Ze binden wat elkaar tegenspreekt, zonder *en* ertussen. Ze noemen iets in het werk, een licht of een hoogte. En ze zwijgen over wat ik erbij moet voelen. Wie *klaarduister* hoort, moet zelf nog kijken.
 
@@ -50,19 +50,19 @@ Zo wil ik spreken. Het grijs hoeft niet te kiezen tussen wit en zwart. Het heeft
 
 ### Wittgenstein: een woord werkt in zijn gebruik
 
-Wittgenstein vraagt niet wat schoonheid is. Hij kijkt wat wij doen wanneer we het woord gebruiken. In zijn lessen over esthetica werkt zo’n woord [bijna als een gebaar](https://plato.stanford.edu/entries/wittgenstein-aesthetics/). *Geweldig* is een opgestoken hand. Het gebaar is echt, maar het wijst nergens naar.
+Wittgenstein vraagt niet wat schoonheid is. Hij kijkt wat wij doen wanneer we het woord gebruiken. In zijn lessen over esthetica werkt zo’n woord bijna als een gebaar. *Geweldig* is een opgestoken hand. Het gebaar is echt, maar het wijst nergens naar. Wie bij de kleermaker een jas past, zegt zelden dat ze mooi is. Hij zegt dat de mouw te lang is, of dat het zo goed zit. Daar begint een oordeel dat een ander kan volgen.
 
-Hij gaf mij nog drie dingen. Vergelijken gaat voor verklaren: een combinatie is een vergelijking in één woord. Zien is ook zien als: dezelfde tekening is een eend en dan een haas, en op het papier verandert niets. En een woord kan op een plaats staan waar het niet thuishoort. Hij vraagt of woensdag eerder vet of mager is, en hij bedoelt dat [niet als metafoor](https://languagegoesonholiday.blogspot.com/2013/08/where-was-i.html). Precies dat vraag ik van *tederheid* wanneer ik er *kleur* voor zet.
+Hij gaf mij nog drie dingen. Vergelijken gaat voor verklaren: een combinatie is een vergelijking in één woord. Zien is ook zien als: dezelfde tekening is een eend en dan een haas, en op het papier verandert niets. En een woord kan op een plaats staan waar het niet thuishoort. Hij vraagt of woensdag eerder vet of mager is, en hij bedoelt dat niet als metafoor. Precies dat vraag ik van *tederheid* wanneer ik er *kleur* voor zet.
 
 Hij waarschuwt mij ook. Een woord dat alleen ik kan controleren, is geen woord. Daarom begint elk vermoeden bij iets wat een ander kan aanwijzen.
 
 ### Lacan: er blijft iets over
 
-Bij Lacan glijdt de betekenis onder de woorden door. Op sommige plaatsen wordt ze even vastgezet. Hij noemt dat een [*point de capiton*](https://nosubject.com/Quilting_Point), naar de knoop waarmee een stoffeerder de vulling op haar plaats houdt. Zo begrijp ik een combinatie, als een knoop in een kussen. Ze houdt een ervaring lang genoeg stil om erover te spreken. Daarna mag ze weer los.
+Bij Lacan glijdt de betekenis onder de woorden door. Op sommige plaatsen wordt ze even vastgezet. Hij noemt dat een *point de capiton*, naar de knoop waarmee een stoffeerder de vulling op haar plaats houdt. Zo begrijp ik een combinatie, als een knoop in een kussen. Ze houdt een ervaring lang genoeg stil om erover te spreken. Daarna mag ze weer los.
 
 Een Nederlandse samenstelling doet dat in het klein. Bij *kleuren* weet ik nog niets. Pas bij *tederheid* blijkt wat die kleuren waren.
 
-In 1960 maakte Lacan zelf een samenstelling: [*extimité*](https://nosubject.com/Extimacy), van *extérieur* en *intimité*. Het meest eigene bevindt zich buiten mij. Ik ken geen beter woord voor wat een kunstwerk doet. Daar hangt, aan de muur, iets wat van mij blijkt te zijn.
+In 1960 maakte Lacan zelf een samenstelling: *extimité*, van *extérieur* en *intimité*. Het meest eigene bevindt zich buiten mij. Ik ken geen beter woord voor wat een kunstwerk doet. Daar hangt, aan de muur, iets wat van mij blijkt te zijn.
 
 En dan is er wat zich niet laat zeggen. Mijn gemis aan woorden is dus geen gebrek dat ik ooit zal oplossen. Het is de reden waarom ik blijf spreken.
 
@@ -74,7 +74,7 @@ Heidegger verzette zich tegen een esthetica waarin het werk alleen dient om bele
 
 ### Kant, Gallie en Eco: een vorm om in te twisten
 
-Over smaak valt niet te *disputieren*, schreef Kant, want er is geen begrip dat het bewijs levert. Er valt wel over te [*streiten*](https://projekt-gutenberg.org/authors/immanuel-kant/books/immanuel-kant-kritik-der-urteilskraft/chapter/66), want wie iets mooi vindt, hoopt op instemming. W.B. Gallie noemde *kunst* een [begrip dat betwist blijft](https://en.wikipedia.org/wiki/Essentially_contested_concept), omdat de discussie bij het gebruik hoort. Umberto Eco gaf mij de vorm. Zijn [open werk](https://muse.jhu.edu/document/6633) is niet vormeloos: de maker legt een net van relaties aan en de lezer beweegt daarbinnen vrij.
+Over smaak valt niet te *disputieren*, schreef Kant, want er is geen begrip dat het bewijs levert. Er valt wel over te *streiten*, want wie iets mooi vindt, hoopt op instemming. W.B. Gallie noemde *kunst* een begrip dat betwist blijft, omdat de discussie bij het gebruik hoort. Umberto Eco gaf mij de vorm. Zijn open werk is niet vormeloos: de maker legt een net van relaties aan en de lezer beweegt daarbinnen vrij.
 
 Dit lexicon is gemaakt om te *streiten*. Bijna elk vermoeden eindigt met een vraag.
 
@@ -82,13 +82,13 @@ Dit lexicon is gemaakt om te *streiten*. Bijna elk vermoeden eindigt met een vra
 
 Ik begin niet bij nul. Anderen hebben gedaan wat ik alleen niet kan: aan velen vragen wat kunst met hen doet, en geduldig luisteren.
 
-Ines Schindler en haar collega’s vroegen het aan [494 bezoekers van 25 kunstevenementen](https://doi.org/10.1371/journal.pone.0178899) en onderscheidden 21 gevoelens. Emery Schubert las [honderd publicaties](https://doi.org/10.1177/02762374221143728) en vond 111 termen. Eftychia Stamkou, Dacher Keltner, Rebecca Corona, Eda Aksoy en Alan Cowen brachten in kaart wat [1.457 kunstwerken](https://doi.org/10.1038/s41598-024-69686-9) oproepen, in 25 dimensies die in elkaar overlopen. John Koenig maakte met *The Dictionary of Obscure Sorrows* woorden voor verdriet dat nog geen naam had.
+Ines Schindler en haar collega’s vroegen het aan 494 bezoekers van 25 kunstevenementen en onderscheidden 21 gevoelens. Emery Schubert las honderd publicaties en vond 111 termen. Eftychia Stamkou, Dacher Keltner, Rebecca Corona, Eda Aksoy en Alan Cowen brachten in kaart wat 1.457 kunstwerken oproepen, in 25 dimensies die in elkaar overlopen. John Koenig maakte met *The Dictionary of Obscure Sorrows* woorden voor verdriet dat nog geen naam had.
 
 Zij maken veel mensen vergelijkbaar. Ik vraag bij één werk waarom het mij raakte. Het ene heeft het andere nodig.
 
 ## De oude woorden
 
-Franciscus Junius schreef in 1641 over *spraeckeloose verbaestheydt*. Samuel van Hoogstraten, leerling van Rembrandt, vond schoonheid alleen te weinig. Er moest ook *beweeglijkheyt* in zitten. Het Nederlands had [een rijke taal](https://jhna.org/wp-content/uploads/2017/08/JHNA_8.2_Weststeijn.pdf) voor wat een beeld met een kijker doet. Ik neem een onderbroken draad weer op.
+Franciscus Junius schreef in 1641 over *spraeckeloose verbaestheydt*. Samuel van Hoogstraten, leerling van Rembrandt, vond schoonheid alleen te weinig. Er moest ook *beweeglijkheyt* in zitten. Thijs Weststeijn heeft laten zien hoe rijk het Nederlands van toen was aan woorden voor wat een beeld met een kijker doet. Ik neem een onderbroken draad weer op.
 
 | Woord | Bron | Wat het zegt |
 |----------------|----------|--------------------|
@@ -99,7 +99,7 @@ Franciscus Junius schreef in 1641 over *spraeckeloose verbaestheydt*. Samuel van
 | **verwarden zinnestrijdt** | Van Hoogstraten, 1678 | innerlijke strijd die beangstigt en verwart |
 | **beweeglijkheyt** | Van Hoogstraten, 1678 | de kracht in een beeld die het gemoed beroert |
 
-In de ateliers klonken nog andere woorden. Het Instituut voor de Nederlandse Taal bracht ze samen in [*Woorden voor Rembrandt*](https://ivdnt.org/wp-content/uploads/2020/08/rembrandtwdbje_v10.pdf).
+In de ateliers klonken nog andere woorden. Het Instituut voor de Nederlandse Taal bracht ze samen in *Woorden voor Rembrandt*.
 
 | Atelierwoord | Wat het was |
 |----------------|------------------------------|
@@ -143,7 +143,7 @@ De Grieken waren hen voorgegaan, en andere tradities hadden hun eigen woorden.
 
 Ik vertaal ze niet. Ze horen bij hun eigen wereld. Ze tonen mij hoe fijn een taal kan worden als mensen lang genoeg kijken.
 
-Reizende woorden slijten. Het Latijnse *carmen*, lied en toverspreuk, werd [charme](https://www.merriam-webster.com/dictionary/charm). *Grammatica* werd via het Schots [glamour](https://www.merriam-webster.com/wordplay/the-history-of-glamour), eerst een betovering en nu een uitstraling. Het Griekse werkwoord voor tragedie spelen betekent in het Nieuwgrieks gewoon zingen. Wie een woord scherp wil houden, moet het blijven aanwijzen.
+Reizende woorden slijten. Het Latijnse *carmen*, lied en toverspreuk, werd charme. *Grammatica* werd via het Schots glamour, eerst een betovering en nu een uitstraling. Het Griekse werkwoord voor tragedie spelen betekent in het Nieuwgrieks gewoon zingen. Wie een woord scherp wil houden, moet het blijven aanwijzen.
 
 # II. De grammatica
 
@@ -157,17 +157,17 @@ Links staat *daar*: wat ik in een werk kan aanwijzen. Rechts staat *hier*: wat h
 
 | Woord | Wat het aanwijst | Wat de wortel opent |
 |----------|----------------------|----------------------|
-| **kleur** | wat een oppervlak laat zien en wat het toedekt | Latijn *color*, een bedekking, verwant met [verbergen](https://www.etymonline.com/word/colour) |
+| **kleur** | wat een oppervlak laat zien en wat het toedekt | Latijn *color*, een bedekking, verwant met verbergen |
 | **vorm** | de grens waarbinnen iets zichzelf is | Latijn *forma*, gedaante |
-| **lijn** | een weg die het oog kan volgen | Latijn *linea*, een [draad van linnen](https://www.etymonline.com/word/line) |
-| **licht** | wat zichtbaar maakt en zelf nauwelijks gezien wordt | familie van [*lux* en *leukós*](https://www.etymonline.com/word/*leuk-), helder |
+| **lijn** | een weg die het oog kan volgen | Latijn *linea*, een draad van linnen |
+| **licht** | wat zichtbaar maakt en zelf nauwelijks gezien wordt | familie van *lux* en *leukós*, helder |
 | **klank** | geluid met een eigen lichaam | bij *klinken*, een woord dat zelf klinkt |
-| **ritme** | een terugkeer die ik begin te verwachten | Grieks *rhythmós*, volgens Benveniste de tijdelijke schikking van [iets wat stroomt](https://www.rhuthmos.eu/IMG/article_PDF/article_a2299.pdf) |
+| **ritme** | een terugkeer die ik begin te verwachten | Grieks *rhythmós*, volgens Benveniste de tijdelijke schikking van iets wat stroomt |
 | **stilte** | wat hoorbaar wordt wanneer het ophoudt | wellicht bij *stellen*: onbeweeglijk |
-| **materie** | de stof, voor ze iets voorstelt | Latijn *materia*, [hout](https://www.etymonline.com/word/materiality), vaak verbonden met *mater*, moeder |
+| **materie** | de stof, voor ze iets voorstelt | Latijn *materia*, hout, vaak verbonden met *mater*, moeder |
 | **ruimte** | wat tussen de dingen ligt en mij een plaats geeft | Oudnederlands *rūm*, een vertrek |
 | **beweging** | verandering die ik zie, of alleen vermoed | *beweeglijkheyt* was bij Van Hoogstraten de kracht van een beeld |
-| **gebaar** | het spoor van een lichaam dat iets wilde | bevat *baren*, dat vroeger [dragen](https://dbnl.org/tekst/_taa014199301_01/_taa014199301_01_0065.php) betekende |
+| **gebaar** | het spoor van een lichaam dat iets wilde | bevat *baren*, dat vroeger dragen betekende |
 | **schaal** | de maat van het werk tegenover de mijne | Latijn *scala*, een ladder |
 | **hoeveelheid** | hoeveel het er zijn, voor ik begin te tellen | *hoe veel*: een vraag die een ding werd |
 | **herkomst** | wat ik over het werk weet en niet meer kan wegdenken | *her* en *komst*: waar iets vandaan kwam |
@@ -177,18 +177,18 @@ Links staat *daar*: wat ik in een werk kan aanwijzen. Rechts staat *hier*: wat h
 | Woord | Wat het doet | Wat de wortel opent |
 |----------|----------------------|----------------------|
 | **ontzag** | ik word stil voor iets wat mij te boven gaat | van *ontzien*: de ogen afwenden |
-| **tederheid** | ik word voorzichtig | een oud woordenboek legt het naast Latijn [*tener*](https://www.dbnl.org/tekst/weil004nede14_01/weil004nede14_01_0171.php), zacht |
-| **autoriteit** | ik schik mij, voor ik daartoe besloten heb | Latijn *auctor*, [wie iets doet groeien](https://en.wikipedia.org/wiki/Auctoritas) |
+| **tederheid** | ik word voorzichtig | een oud woordenboek legt het naast Latijn *tener*, zacht |
+| **autoriteit** | ik schik mij, voor ik daartoe besloten heb | Latijn *auctor*, wie iets doet groeien |
 | **ongeloof** | ik zie het en kan het niet aannemen | *geloof* met een ontkenning |
-| **rust** | ik hoef niets meer vast te houden | misschien [de afstand waarna je gaat zitten](https://www.etymonline.com/word/rest) |
-| **toorn** | ik wil dat het anders was | wellicht uit een wortel voor [splijten en scheuren](https://en.wiktionary.org/wiki/Zorn) |
-| **honger** | ik wil meer van wat er te weinig is | wellicht uit een wortel voor [pijn en verlangen](https://www.wiktionary.com/wiki/Reconstruction:Proto-Germanic/hungruz) |
-| **schroom** | ik kom niet dichterbij, hoewel het mag | volgens Weiland [een siddering](https://www.dbnl.org/tekst/weil004nede12_01/weil004nede12_01_1862.php) |
-| **troost** | het verdriet blijft en ik ben er niet meer alleen mee | verwant met Engels *trust*, [vertrouwen](https://www.etymonline.com/word/trusty) |
+| **rust** | ik hoef niets meer vast te houden | misschien de afstand waarna je gaat zitten |
+| **toorn** | ik wil dat het anders was | wellicht uit een wortel voor splijten en scheuren |
+| **honger** | ik wil meer van wat er te weinig is | wellicht uit een wortel voor pijn en verlangen |
+| **schroom** | ik kom niet dichterbij, hoewel het mag | volgens Weiland een siddering |
+| **troost** | het verdriet blijft en ik ben er niet meer alleen mee | verwant met Engels *trust*, vertrouwen |
 | **weerstand** | ik duw terug, of het werk duwt mij weg | *weer* is tegen: ertegenover staan |
-| **heimwee** | ik mis een plaats, ook een waar ik nooit was | een Zwitsers woord, [voor het eerst in 1651](https://hls-dhs-dss.ch/de/articles/017439/) |
+| **heimwee** | ik mis een plaats, ook een waar ik nooit was | een Zwitsers woord, voor het eerst in 1651 |
 | **vreugde** | ik word ruimer dan ik was | Germaans, bij *vrolijk* |
-| **walging** | mijn lichaam zegt nee voor ik iets denk | misschien van [rollen](https://etymologiebank.nl/trefwoord/walgen): het rolt in de buik |
+| **walging** | mijn lichaam zegt nee voor ik iets denk | misschien van rollen: het rolt in de buik |
 | **duizeling** | ik verlies even waar onder is | Middelnederlands *duselen*, ook tuimelen |
 
 Een wortel opent een woord. Hij bewijst niets over wat het nu betekent.
@@ -212,7 +212,7 @@ In een Nederlandse samenstelling draagt het rechterdeel de kern. Een kleurentede
 | daar + daar | tuiling, *consonantie* | stiltekleur | twee eigenschappen die in het werk één worden |
 | hier + hier | menging, *mixtuur* | troosthonger | twee gevoelens die in mij één worden |
 
-De Latijnse namen zijn op dezelfde manier gebouwd. *Affect* is [aan en doen](https://www.etymonline.com/de/word/affect). *Aspect* is [aan en zien](https://www.etymonline.com/word/aspect). *Consonantie* is [samen en klinken](https://www.etymonline.com/pt/word/consonance).
+De Latijnse namen zijn op dezelfde manier gebouwd. *Affect* is aan en doen. *Aspect* is aan en zien. *Consonantie* is samen en klinken.
 
 Achtentwintig maal achtentwintig geeft 784 combinaties. Dat aantal is eindig. Wat ze kunnen betekenen, is het niet.
 
@@ -226,7 +226,7 @@ Een voorvoegsel plaatst een woord in de tijd, in het lichaam of in de zaal. De w
 |------------|----------|------------------|------------------|
 | voor- | pre | vooraf | voorlicht, *pre(licht)* |
 | na- | post | wat achterblijft | naruimte, *post(ruimte)* |
-| na- in *namaak* | [pseudo](https://www.etymonline.com/word/pseudo-) | wat iets anders achternaloopt | namaak, *pseudo(werk)* |
+| na- in *namaak* | pseudo | wat iets anders achternaloopt | namaak, *pseudo(werk)* |
 | binnen- | intra | wat het lichaam vanbinnen doet | binnengebaar, *intra(gebaar)* |
 | on- | a | de ontkenning | onrust, *a(rust)* |
 | om- | peri | wat eromheen staat | omruis, *peri(ruis)* |
@@ -248,7 +248,7 @@ De streep is een antwoord. De puntjes zijn een belofte aan mijzelf. De haakjes z
 
 ## De opmerkwoorden
 
-De vermoedens noemen, de grammatica buigt, en de opmerkwoorden zetten in beweging. *Opmerken* is [waarnemen en ook zeggen](https://www.encyclo.nl/begrip/Opmerken). Een opmerkwoord zegt wat er gebeurt en wie het doet.
+De vermoedens noemen, de grammatica buigt, en de opmerkwoorden zetten in beweging. *Opmerken* is waarnemen en ook zeggen. Een opmerkwoord zegt wat er gebeurt en wie het doet.
 
 | Wie | Opmerkwoord | Wat ik ermee opmerk |
 |----------|--------------|--------------------------|
@@ -269,12 +269,12 @@ Achter bijna elk oud woord van bewondering zit een lichaam. Ook dat zijn opmerkw
 
 | Opmerkwoord | Taal | Wat het ooit zei |
 |--------------|------------------|----------------------|
-| **verrukken** | Nederlands | [wegrukken](https://www.etymologiebank.nl/trefwoord/verrukken) |
-| **vervoeren** | Nederlands | [op een dwaalspoor brengen](https://etymologiebank.nl/trefwoord/vervoering), verleiden |
-| **treffen** | Nederlands | [raken, bereiken](https://etymologiebank.nl/trefwoord/treffen) |
-| **bekoren** | Nederlands | [op de proef stellen](https://www.etymologiebank.nl/trefwoord/bekoring), dan verleiden |
-| **verbazen** | Nederlands | [in de war brengen](https://www.etymologiebank.nl/trefwoord/verbazen) |
-| **ontroeren** | Nederlands | [in onrustige beweging brengen](https://www.dbnl.org/tekst/weil004nede10_01/weil004nede10_01_3443.php) |
+| **verrukken** | Nederlands | wegrukken |
+| **vervoeren** | Nederlands | op een dwaalspoor brengen, verleiden |
+| **treffen** | Nederlands | raken, bereiken |
+| **bekoren** | Nederlands | op de proef stellen, dan verleiden |
+| **verbazen** | Nederlands | in de war brengen |
+| **ontroeren** | Nederlands | in onrustige beweging brengen |
 | **walgen** | Nederlands | misschien rollen, in de buik |
 | **getuigen** | Nederlands | ervoor instaan dat ik het gezien heb |
 | **iainein** | Grieks | verwarmen, en dan het hart opvrolijken |
@@ -302,11 +302,11 @@ Wie geraakt is, spreekt zelden in volzinnen.
 
 **De stapeling.** Woorden naast elkaar, zonder werkwoord dat ze aan elkaar moet praten. De punt is een ademhaling. *Buik warm. Hoofd open. Jas nog niet.*
 
-**Eén woord.** Paul van Ostaijen werkte een tijd met het [eenwoordvers](https://dbnl.org/tekst/_ons003196901_01/_ons003196901_01_0185.php). Later zocht hij de [sonoriteit van het woord](https://dbnl.org/tekst/_bzz001197801_01/_bzz001197801_01_0189.php), waar zin en klank samen trillen. *Rood* kan een volledige uitspraak zijn. *Kleurkleur* is kleur die alleen nog kleur is.
+**Eén woord.** Paul van Ostaijen werkte een tijd met het eenwoordvers. Later zocht hij de sonoriteit van het woord, waar zin en klank samen trillen. *Rood* kan een volledige uitspraak zijn. *Kleurkleur* is kleur die alleen nog kleur is.
 
-**Eén kleur.** Rodtsjenko toonde in 1921 [drie doeken](https://www.moma.org/interactives/exhibitions/1998/rodchenko/texts/death_of_painting.html), rood, geel en blauw, en vond de schilderkunst daarmee afgerond. Yves Klein schilderde in één blauw en zocht er het onbegrensde in. Eén kleur kan een einde zijn of een opening. Aan het vlak alleen zie ik dat niet.
+**Eén kleur.** Rodtsjenko toonde in 1921 drie doeken, rood, geel en blauw, en vond de schilderkunst daarmee afgerond. Yves Klein schilderde in één blauw en zocht er het onbegrensde in. Eén kleur kan een einde zijn of een opening. Aan het vlak alleen zie ik dat niet.
 
-**Eén toon.** Giacinto Scelsi schreef in 1959 [vier stukken](https://brahms.ircam.fr/en/composer/giacinto-scelsi/workcourse) die elk rond één noot draaien. Kleins [Monotone-Silence Symphony](https://www.wikipedia.org/wiki/Monotone-Silence_Symphony) houdt twintig minuten één akkoord aan en zwijgt daarna even lang.
+**Eén toon.** Giacinto Scelsi schreef in 1959 vier stukken voor orkest die elk rond één noot draaien. De toonhoogte blijft, de kleur en de kracht bewegen. Kleins Monotone-Silence Symphony houdt twintig minuten één akkoord aan en zwijgt daarna even lang.
 
 **Zwijgen.** Niet elk zwijgen is ontzag. Soms is het de nauwkeurigste zin die er was.
 
@@ -331,7 +331,7 @@ Wie geraakt is, spreekt zelden in volzinnen.
 5. Ik zoek het werk waar het woord niet past.
 6. Ik behoud het woord, keer het om, of laat het vallen.
 
-Aristoteles kende dit soort woorden. In de [Poetica](https://classics.mit.edu/Aristotle/poetics.3.3.html) vindt hij het dubbele woord het best passen bij het koorlied. Hij waarschuwt ook. Wie alleen in metaforen spreekt, maakt een raadsel. Een goede stijl mengt het vreemde met het gewone.
+Aristoteles kende dit soort woorden. In de Poetica vindt hij het dubbele woord het best passen bij het koorlied. Hij waarschuwt ook. Wie alleen in metaforen spreekt, maakt een raadsel. Een goede stijl mengt het vreemde met het gewone.
 
 # III. De vermoedens
 
@@ -353,7 +353,7 @@ Is de kleur teder, of word ik het?
 
 **Schaarsgeel** · *kleurhonger*
 
-Het kan zijn dat een kleur een tekort maakt dat er vóór het kijken niet was. Bij Proust sterft de schrijver Bergotte voor een stukje gele muur van Vermeer. Kenners zijn het er [niet over eens](https://essentialvermeer.com/proust/proust.html) waar dat stukje zich bevindt.
+Het kan zijn dat een kleur een tekort maakt dat er vóór het kijken niet was. Bij Proust sterft de schrijver Bergotte voor een stukje gele muur van Vermeer. Kenners zijn het er niet over eens waar dat stukje zich bevindt. Sommigen wijzen een muur aan, anderen een dak.
 
 *Geel. Nog. Nog geel. Op.*
 
@@ -473,7 +473,7 @@ Het kan zijn dat een stenen trap mij geruststelt omdat haar treden uitgesleten z
 
 **Halfverheven** · *ruimteontzag*
 
-Het kan zijn dat een zaal hetzelfde ontzag opent als het binnengaan in een kathedraal. Sacraal, eerder dan heilig. *Heilig* vraagt een geloof of een god. *Sacraal* vraagt alleen een drempel. Het Latijnse *sacer* was wat apart gezet is, gewijd en soms ook vervloekt. Kant beschreef hoe wie voor het eerst [de Sint-Pieter binnenkomt](https://courses.washington.edu/asthetik/thiti_mathematical.html), het geheel niet meer bijeenkrijgt.
+Het kan zijn dat een zaal hetzelfde ontzag opent als het binnengaan in een kathedraal. Sacraal, eerder dan heilig. *Heilig* vraagt een geloof of een god. *Sacraal* vraagt alleen een drempel. Het Latijnse *sacer* was wat apart gezet is, gewijd en soms ook vervloekt. Kant beschreef hoe wie voor het eerst de Sint-Pieter binnenkomt, het geheel niet meer bijeenkrijgt. De verbeelding bereikt haar grens, valt terug in zichzelf en vindt daar een ontroerd genoegen.
 
 Een zaal van Mark Rothko
 
@@ -679,7 +679,7 @@ Een ervaring begint voor het werk, gaat door na het werk en kan terugkomen. Ze h
 
 **Voorlicht**
 
-Het kan zijn dat ik de maker al ken voor ik het werk zie. De naam steekt een licht aan, en even is er opwinding. Dan begint het kijken pas, of het is al voorbij. *Voorlichten* is ook inlichten. Axel Cleeremans en zijn collega’s lieten mensen schilderijen rangschikken, met en zonder naam. Voor wie niet in kunst geschoold was, werkte de naam als [een teken van waarde](https://ideas.repec.org/p/cor/louvrp/2859.html).
+Het kan zijn dat ik de maker al ken voor ik het werk zie. De naam steekt een licht aan, en even is er opwinding. Dan begint het kijken pas, of het is al voorbij. *Voorlichten* is ook inlichten. Axel Cleeremans en zijn collega’s lieten mensen schilderijen rangschikken, met en zonder naam. Voor wie niet in kunst geschoold was, werkte de naam als een teken van waarde.
 
 Hetzelfde schilderij, eerst zonder kaartje en dan met
 
@@ -695,7 +695,7 @@ Stelt het werk mij teleur, of het bordje?
 
 **Omstand** · *omruis → …*
 
-Het kan zijn dat ik voor een werk sta en het niet bereik. Er zijn flitsen, veel volk, meningen en onbegrip. Het hangt slecht. Wat ik voel, gaat over de zaal en nog niet over het werk. *Omstandigheid* is letterlijk wat eromheen staat, net als het Latijnse [*circumstantia*](https://www.etymonline.com/it/word/circumstance). De omstanders zijn de omstandigheid. Bezoekers van het Louvre kijken gemiddeld [vijftig seconden](https://presse.louvre.fr/reopening-of-the-newly-renovated-salle-des-etatsbr-the-emmona-lisa-em-back-in-its-rightful-place) naar de Mona Lisa.
+Het kan zijn dat ik voor een werk sta en het niet bereik. Er zijn flitsen, veel volk, meningen en onbegrip. Het hangt slecht. Wat ik voel, gaat over de zaal en nog niet over het werk. *Omstandigheid* is letterlijk wat eromheen staat, net als het Latijnse *circumstantia*. De omstanders zijn de omstandigheid. Bezoekers van het Louvre kijken gemiddeld vijftig seconden naar de Mona Lisa.
 
 Karel van Mander noemde alles rondom het onderwerp in 1604 de *omstand*. De pijl eindigt op de puntjes. Het werk was nog niet aan de beurt. Ik mag er dan niet over oordelen, ook niet slecht.
 
@@ -705,7 +705,7 @@ Hoort de zaal bij het werk? Zeg ik ja bij Rothko, mag ik dan nee zeggen bij de M
 
 **( )** · *met tranen*
 
-Het kan zijn dat er emotie is zonder richting. Ik weet niet waarover ik huil. Rothko vond dat wie voor zijn doeken weende, [dezelfde religieuze ervaring](https://apollo-magazine.com/?p=951561) had als hij bij het schilderen. Ik weet niet of dat zo is. Hier blijven de haakjes open.
+Het kan zijn dat er emotie is zonder richting. Ik weet niet waarover ik huil. Rothko vond dat wie voor zijn doeken weende, dezelfde religieuze ervaring had als hij bij het schilderen. Ik weet niet of dat zo is. Hier blijven de haakjes open.
 
 Moet een traan een reden hebben?
 
@@ -721,7 +721,7 @@ Kijk ik nog, of poseer ik al?
 
 **Volleeg** · *namaak*
 
-Het kan zijn dat een werk iets is *in de aard van*. Het kent de klank van een ander en niet de reden ervan. Geen enkele cel van mij heeft er iets aan. Dan is weggaan geen zwakte. Het is een oordeel. Clement Greenberg trok in 1939 dezelfde grens: kitsch bootst [de effecten](https://www.bu.edu/partisanreview/books/PR1939V6N5/HTML/files/assets/basic-html/page48.html) van kunst na.
+Het kan zijn dat een werk iets is *in de aard van*. Het kent de klank van een ander en niet de reden ervan. Geen enkele cel van mij heeft er iets aan. Dan is weggaan geen zwakte. Het is een oordeel. Clement Greenberg trok in 1939 dezelfde grens: kitsch bootst de effecten van kunst na, de avant-garde de weg ernaartoe.
 
 Een groep in de aard van Pink Floyd, naast Pink Floyd
 
@@ -733,7 +733,7 @@ Kan iemand een echte belevenis hebben bij namaak? En wie van ons twee is dan eer
 
 Het kan zijn dat ik in een concert blijf terwijl ik voel dat het op dat moment niet goed voor mij is. Na het einde is mijn wereld rijker. Het werk heeft mij niet getroost. Het heeft plaats gemaakt.
 
-Of ik blijf, hangt niet af van hoe zwaar het is. Het hangt af van hoe eerlijk het is. Is het echt, dan komt het wijde, ook als het uit onbegrip en teleurstelling bestaat. Niet begrijpen maakt ook plaats. In het Latijn liggen *experiri*, ervaren, en *periculum*, gevaar, [dicht bij elkaar](https://www.etymonline.com/index.php?term=perilous).
+Of ik blijf, hangt niet af van hoe zwaar het is. Het hangt af van hoe eerlijk het is. Is het echt, dan komt het wijde, ook als het uit onbegrip en teleurstelling bestaat. Niet begrijpen maakt ook plaats. In het Latijn liggen *experiri*, ervaren, en *periculum*, gevaar, dicht bij elkaar. Achter beide zit een oud woord voor proberen en wagen.
 
 Een moeilijke film, zoals die van Werner Herzog over Kaspar Hauser
 
@@ -749,7 +749,7 @@ Hoort het nalicht nog bij het werk?
 
 **Nastilte**
 
-Het kan zijn dat de film gedaan is en de stilte in mij nog niet. De namen lopen over het doek, de muziek speelt door, en wij blijven zitten. We lezen de aftiteling, misschien om nog niet te moeten opstaan. Julian Hanich noemt stil samen kijken [een gezamenlijke handeling](https://doi.org/10.1093/screen/hju026). Nastilte is het vervolg daarop.
+Het kan zijn dat de film gedaan is en de stilte in mij nog niet. De namen lopen over het doek, de muziek speelt door, en wij blijven zitten. We lezen de aftiteling, misschien om nog niet te moeten opstaan. Julian Hanich noemt stil samen kijken een gezamenlijke handeling: ook wie niets zegt, kijkt met de anderen mee. Nastilte is het vervolg daarop.
 
 Een bioscoopzaal tijdens de aftiteling
 
@@ -757,7 +757,7 @@ Wanneer breekt ze? Bij het licht, bij de jas, of bij de eerste die vraagt wat je
 
 **Stilstorm** · *na…*
 
-Het kan zijn dat er vanbuiten niets beweegt, omdat vanbinnen alles beweegt. *Pijn* is het niet. Het is een overgang, een immobilisatie door intense innerlijke beleving. *Roerloos* komt dichtbij, want *roeren* zit ook in *ontroeren*. Junius kwam in 1641 nog dichter met zijn *verruckte verslaegenheyd*. Arnold van Gennep noemde de fase tussen niet meer en nog niet naar het Latijnse [*limen*](https://www.encyclopedia.com/social-sciences-and-law/sociology-and-social-reform/sociology-general-terms-and-concepts/liminality), drempel. De film is gedaan en de straat is er nog niet.
+Het kan zijn dat er vanbuiten niets beweegt, omdat vanbinnen alles beweegt. *Pijn* is het niet. Het is een overgang, een immobilisatie door intense innerlijke beleving. *Roerloos* komt dichtbij, want *roeren* zit ook in *ontroeren*. Junius kwam in 1641 nog dichter met zijn *verruckte verslaegenheyd*. Arnold van Gennep noemde de fase tussen niet meer en nog niet naar het Latijnse *limen*, drempel. De film is gedaan en de straat is er nog niet.
 
 Lars von Trier, *Dancer in the Dark*
 
@@ -769,7 +769,7 @@ Is wat achterblijft van Selma, of van mij? En mag een film mij dit aandoen?
 
 Het kan zijn dat ik terug wil naar een werk, volgende week of over tien jaar. Ik denk dat ik het werk opnieuw wil beleven. Misschien wil ik weten wie ik nu ben als ik ervoor sta.
 
-*Weer* is opnieuw en terug, en in *weerstand* is het tegen. Een weerzien kan dus tegenvallen. Kierkegaard liet een man naar Berlijn terugreizen om te toetsen of [herhaling bestaat](https://philarchive.org/archive/BRLSKR). Het mislukte. T.J. Clark ging maandenlang, dag na dag, naar [twee schilderijen van Poussin](https://arthistory.berkeley.edu/publications/sight-death-experiment-art-writing) kijken. Hij noteerde wat er verschoof.
+*Weer* is opnieuw en terug, en in *weerstand* is het tegen. Een weerzien kan dus tegenvallen. Kierkegaard liet een man naar Berlijn terugreizen om te toetsen of herhaling bestaat. Het mislukte. T.J. Clark ging maandenlang, dag na dag, naar twee schilderijen van Poussin kijken, een landschap met een slang en een landschap in kalm weer. Hij noteerde wat er verschoof.
 
 Als het weerzien tegenvalt, is het werk dan kleiner geworden, of ik groter? En moet ik sommige werken nooit terugzien?
 
@@ -790,7 +790,7 @@ De aandoening verliest en het aanzien wint. Wat het werk met mij doet, slijt. Wa
 | wint | handwonder | hoe meer ik van tekenen weet, hoe minder ik het geloof |
 | wint | stofhoog | ik kom dichterbij en zie meer verf |
 
-Een werk dat alleen verrast, is na één keer op. Een werk dat ook verrast, houdt iets over. In een onderzoek [verloor](https://www.leeds.ac.uk/news/article/3373/does-increased-exposure-to-a-piece-of-art-make-us-like-it-more) Thomas Kinkade bij herhaling en John Everett Millais niet. Zo lees ik het graag: namaak verdraagt geen weerzien. Kippenvel komt bij herhaling [minder vaak](https://ideas.repec.org/a/plo/pone00/0300494.html), en is sterker bij wie het nog krijgt.
+Een werk dat alleen verrast, is na één keer op. Een werk dat ook verrast, houdt iets over. In een onderzoek zagen studenten sommige schilderijen vaker dan andere. Thomas Kinkade verloor bij herhaling en John Everett Millais niet. Zo lees ik het graag: namaak verdraagt geen weerzien. Kippenvel komt bij herhaling minder vaak, en is sterker bij wie het nog krijgt.
 
 Is de eerste keer de echte waarde, en al de rest herinnering? Of begint de waarde pas als de verrassing weg is?
 
@@ -810,7 +810,7 @@ Een herhaald patroon stelt mijn oog gerust. Een herhaalde sample kan mijn oor te
 
 *Weer. Weer. Weer. Weg.*
 
-Afkeer is niet de regel. Elizabeth Margulis voegde herhaling toe aan moeilijke hedendaagse muziek, en gewone luisteraars vonden die [aangenamer](https://blog.oup.com/2014/01/music-repetition-neuroscience/). *Draaideur* noemt het punt waar dat omslaat. Deleuze vertrekt van een gedachte van Hume: de herhaling verandert niets aan het ding, maar wel iets in de geest die toekijkt. De veertigste sample is gelijk aan de eerste. Ik ben dat niet meer.
+Afkeer is niet de regel. Elizabeth Margulis voegde herhaling toe aan moeilijke hedendaagse muziek, van Luciano Berio en Elliott Carter, en gewone luisteraars vonden die aangenamer. *Draaideur* noemt het punt waar dat omslaat. Deleuze vertrekt van een gedachte van Hume: de herhaling verandert niets aan het ding, maar wel iets in de geest die toekijkt. De veertigste sample is gelijk aan de eerste. Ik ben dat niet meer.
 
 Een levende drummer herhaalt nooit precies. Een digitale lus doet alsof het anders is. Misschien staat mij niet de herhaling tegen, maar de weigering om te verschillen.
 
@@ -952,7 +952,7 @@ Deze honderd waren er eerst. Ze volgen niet allemaal de grammatica, en dat hoeft
 
 ## Het verhevene
 
-Gesublimeerde woede is geen afgekoelde woede. Ze heeft al haar kracht nog, maar ze slaat niet meer. In de [alchemie](https://www.etymonline.com/word/Sublimation) was sublimeren een vaste stof laten verdampen en weer laten neerslaan. De stof verdwijnt niet. Ze komt zuiverder terug.
+Gesublimeerde woede is geen afgekoelde woede. Ze heeft al haar kracht nog, maar ze slaat niet meer. In de alchemie was sublimeren een vaste stof laten verdampen en weer laten neerslaan. De stof verdwijnt niet. Ze komt zuiverder terug.
 
 Bij Beethoven maak ik de omzetting mee. Bij Bach is ze al gebeurd. Dat is een manier van luisteren, geen wet.
 
@@ -979,7 +979,7 @@ Hoop is de lichtste van de vier en de moeilijkste. Ze heeft nog niets in handen.
 
 De hardheid en het bloed die mij dagelijks overspoelen, zijn geen werk. Niemand heeft ze omgezet. Er is geen begin en geen slotakkoord, en het gaat om echte mensen.
 
-Het Latijn hield uit elkaar wat wij met één woord zeggen. *Sanguis* is het bloed in het lichaam. *Cruor* is het bloed [erbuiten](https://www.dictionary.com/e/?p=194728). Daarbij hoort *crudus*, [rauw](https://www.etymonline.com/word/cruel), en van *crudus* komt *crudelis*, wreed.
+Het Latijn hield uit elkaar wat wij met één woord zeggen. *Sanguis* is het bloed in het lichaam. *Cruor* is het bloed erbuiten. Daarbij hoort *crudus*, rauw, en van *crudus* komt *crudelis*, wreed.
 
 Hier stopt het combineren. Een mooi woord voor een echte dode zet mij op de plaats van de kijker, terwijl er een getuige nodig is. Ik gebruik de streep, en daarna alleen gewone woorden: wie, waar, wanneer, door wie. Voor dat leed zijn er namen van mensen.
 
@@ -991,7 +991,27 @@ Ik sta voor iets en ik weet het niet. Lang heb ik dat ogenblik gevuld met een su
 
 Het niet-weten is geen wachtkamer voor het juiste woord. Het is een manier van kijken. Zolang ik niet weet wat iets met mij doet, blijf ik erbij.
 
-Nicolaas van Cusa noemde het [*docta ignorantia*](https://plato.stanford.edu/entries/cusanus), geleerde onwetendheid. Je moet veel weten om goed te zien waar het weten ophoudt. John Keats schreef in 1817 over [*negative capability*](https://mason.gmu.edu/~rnanian/Keats-NegativeCapability.html), het vermogen om in twijfel te verblijven zonder geërgerd naar feiten en redenen te grijpen. Dat grijpen ken ik. Het klinkt bij mij als *geweldig*.
+### Geleerde onwetendheid
+
+Nicolaas van Cusa was kerkjurist, diplomaat en later kardinaal. In de winter van 1437 op 1438 voer hij terug uit Constantinopel. Op zee kreeg hij, zo schreef hij zelf, een inzicht als een geschenk van boven. In 1440 werkte hij het uit in *De docta ignorantia*, over de geleerde onwetendheid.
+
+De twee woorden spreken elkaar tegen en blijven toch samen, zoals *klaar* en *duister*. *Docta* komt van *docere*, onderwijzen. Het is een onwetendheid die iets geleerd heeft. Wie nooit gekeken heeft, weet het ook niet, maar hij merkt het niet. De geleerde onwetende kan aanwijzen wat hem ontgaat. Socrates wist alleen dat hij niet wist. Aristoteles vergeleek ons met een uil die in de zon kijkt. Het is daar niet te donker. Er is te veel licht.
+
+Cusa redeneert zo. Kennen is vergelijken. Ik meet wat ik niet ken aan iets wat ik al ken. Dat lukt zolang er een verhouding is, en tussen het eindige en het oneindige is er geen. Daar houdt het meten op. Het verlangen om te weten houdt niet op.
+
+Hij geeft er een beeld bij. Teken in een cirkel een veelhoek. Geef hem zes hoeken, dan twaalf, dan honderd. Hij komt altijd dichter bij de cirkel en hij wordt hem nooit. Zo staat het verstand tegenover de waarheid. Zo staan mijn woorden tegenover een werk. Elk vermoeden is een hoek erbij. *Geweldig* tekent geen hoek. Het doet alsof het de cirkel al is.
+
+Dat is geen vrijbrief. Een twaalfhoek ligt dichter bij de cirkel dan een driehoek, en het ene woord ligt dichter bij het werk dan het andere. Zoeken heeft dus zin, ook als het niet eindigt. Wat ik onderweg zeg, noemt Cusa een *coniectura*, een vermoeden. Ik schrijf: *het kan zijn dat*.
+
+Voorbij het verstand vallen voor hem de tegendelen samen. Maak een cirkel groter en zijn boog wordt vlakker. Was hij oneindig groot, dan was de boog een rechte lijn. Ik ken dat van voor een werk. Rumoer wordt stil. Roerloos zijn is een storm.
+
+In 1453 stuurde hij de monniken van Tegernsee een geschilderd gelaat met ogen die iedereen volgen. Hang het aan de muur, schreef hij, en loop eraan voorbij, de een naar links en de ander naar rechts. Elk van hen voelt zich aangekeken. Dat de blik ook met de ander meegaat, kan niemand zelf zien. Hij moet het vragen, en de ander geloven. Voor mij begint daar elk gesprek over kunst.
+
+Cusa had het over God. Ik leen zijn houding voor een schilderij, een concert, een lege zaal. Hoe beter ik weet wat ik niet weet, hoe dichter ik erbij sta.
+
+### In twijfel blijven
+
+John Keats schreef in 1817 over *negative capability*, het vermogen om in twijfel te verblijven zonder geërgerd naar feiten en redenen te grijpen. Dat grijpen ken ik. Het klinkt bij mij als *geweldig*.
 
 Een combinatie mag laat komen. Een dag later, een jaar later, of bij een ander werk. Wie samen kijkt, mag samen zwijgen. Vraag dan niet *wat vind je ervan*. Vraag *waar ben je blijven staan*. En een woord dat gevonden is, mag weer vergeten worden. Misschien heb ik het werk daarna opnieuw voor mij, zoals de eerste keer.
 
@@ -1035,50 +1055,50 @@ Dit lexicon is nooit af. Wie een woord mist, mag het maken: links wat je aanwijs
 
 ## Taal en denken
 
-- Aristoteles, [Poetica, 21 en 22](https://classics.mit.edu/Aristotle/poetics.3.3.html); [Politica, 1342a](https://revistas.ufrj.br/index.php/FilosofiaClassica/article/download/3139/2491/6844)
-- Nicolaas van Cusa, *De docta ignorantia*, 1440, via de [Stanford Encyclopedia](https://plato.stanford.edu/entries/cusanus)
-- Immanuel Kant, *Kritik der Urteilskraft*, 1790, [§ 26](https://courses.washington.edu/asthetik/thiti_mathematical.html) en [§ 56](https://projekt-gutenberg.org/authors/immanuel-kant/books/immanuel-kant-kritik-der-urteilskraft/chapter/66)
-- John Keats, [brief over negative capability](https://mason.gmu.edu/~rnanian/Keats-NegativeCapability.html), 1817
-- Søren Kierkegaard, *Gjentagelsen*, 1843, via [PhilArchive](https://philarchive.org/archive/BRLSKR)
-- Arnold van Gennep, *Les rites de passage*, 1909, via [Encyclopedia.com](https://www.encyclopedia.com/social-sciences-and-law/sociology-and-social-reform/sociology-general-terms-and-concepts/liminality)
-- John Dewey, [*Art as Experience*](https://people.wou.edu/~girodm/611/Dewey.pdf), 1934
+- Aristoteles, Poetica, 21 en 22; Politica, 1342a
+- Nicolaas van Cusa, *De docta ignorantia*, 1440, boek I; *De coniecturis*, rond 1442; *De visione Dei*, 1453; via de vertaling van Jasper Hopkins en de Stanford Encyclopedia
+- Immanuel Kant, *Kritik der Urteilskraft*, 1790, § 26 en § 56
+- John Keats, brief over negative capability, 1817: in twijfel kunnen blijven zonder naar zekerheid te grijpen
+- Søren Kierkegaard, *Gjentagelsen*, 1843, via PhilArchive
+- Arnold van Gennep, *Les rites de passage*, 1909, via Encyclopedia.com
+- John Dewey, *Art as Experience*, 1934: een ervaring heeft een verloop en een voltooiing
 - Martin Heidegger, *De oorsprong van het kunstwerk*
-- Clement Greenberg, [*Avant-Garde and Kitsch*](https://www.bu.edu/partisanreview/books/PR1939V6N5/HTML/files/assets/basic-html/page48.html), 1939
-- Ludwig Wittgenstein, *Filosofische onderzoekingen*, en zijn lessen over esthetica, via de [Stanford Encyclopedia](https://plato.stanford.edu/entries/wittgenstein-aesthetics/); over het opmerken van een aspect, [Nordic Wittgenstein Review](https://www.nordicwittgensteinreview.com/article/download/3607/3)
-- W.B. Gallie, [*Essentially Contested Concepts*](https://is.muni.cz/el/fss/podzim2015/ESS419/um/Gallie_1956.pdf?lang=cs), 1956
-- Mircea Eliade, *Het heilige en het profane*, via [een bespreking](https://www.goodreads.com/author_blog_posts/21826345-mircea-eliade-s-guide-to-the-sacred)
-- Jacques Lacan, [point de capiton](https://nosubject.com/Quilting_Point), 1955-1956, en [extimité](https://nosubject.com/Extimacy), 1960
-- Umberto Eco, *Opera aperta*, 1962, via [een bespreking](https://muse.jhu.edu/document/6633)
-- Gilles Deleuze, *Verschil en herhaling*, via de [Internet Encyclopedia of Philosophy](https://iep.utm.edu/d/deleuze.htm)
-- Susan Sontag, [*Regarding the Pain of Others*](https://en.wikipedia.org/wiki/Regarding_the_Pain_of_Others), 2003
+- Clement Greenberg, *Avant-Garde and Kitsch*, 1939
+- Ludwig Wittgenstein, *Filosofische onderzoekingen*, en zijn lessen over esthetica, via de Stanford Encyclopedia; over het opmerken van een aspect, Nordic Wittgenstein Review
+- W.B. Gallie, *Essentially Contested Concepts*, 1956
+- Mircea Eliade, *Het heilige en het profane*, via een bespreking
+- Jacques Lacan, point de capiton, 1955-1956, en extimité, 1960
+- Umberto Eco, *Opera aperta*, 1962, via een bespreking
+- Gilles Deleuze, *Verschil en herhaling*, via de Internet Encyclopedia of Philosophy
+- Susan Sontag, *Regarding the Pain of Others*, 2003: wat kijken naar beelden van leed met ons doet, en wat het niet doet
 - John Koenig, *The Dictionary of Obscure Sorrows*, 2021
 
 ## Kunst en kijken
 
-- Franciscus Junius en Samuel van Hoogstraten, via Thijs Weststeijn, [*The Sublime and the Beholder’s Share*](https://jhna.org/wp-content/uploads/2017/08/JHNA_8.2_Weststeijn.pdf), 2016
-- Johan Huizinga, [historische sensatie](https://dbnl.org/tekst/_hol006199501_01/_hol006199501_01_0096.php)
-- Mark Rothko, via [The Marginalian](https://www.themarginalian.org/2014/02/19/mark-rothko-on-art-selden-rodman/) en [Apollo](https://apollo-magazine.com/?p=951561)
-- T.J. Clark, [*The Sight of Death*](https://arthistory.berkeley.edu/publications/sight-death-experiment-art-writing), 2006
-- Julian Hanich, [*Watching a film with others*](https://doi.org/10.1093/screen/hju026), 2014
-- Robert Farris Thompson, [*An Aesthetic of the Cool*](https://web.uvic.ca/~aschloss/course_mat/MU320/Global%20Rhtyhm%20and%20Human%20Consciousness/ARTICLES%20AND%20REFS%20FOR%20320/An%20Aesthetic%20of%20the%20Cool.pdf), 1973
-- Paul van Ostaijen, via de [DBNL](https://dbnl.org/tekst/_bzz001197801_01/_bzz001197801_01_0189.php)
-- Musée du Louvre, [Reopening of the Newly Renovated Salle des États](https://presse.louvre.fr/reopening-of-the-newly-renovated-salle-des-etatsbr-the-emmona-lisa-em-back-in-its-rightful-place)
-- Instituut voor de Nederlandse Taal, [*Woorden voor Rembrandt*](https://ivdnt.org/wp-content/uploads/2020/08/rembrandtwdbje_v10.pdf)
-- Ulrike Kern, *Light and Shade in Dutch and Flemish Art*, 2014, via [Historians of Netherlandish Art](https://hnanews.org/hnar/reviews/light-shade-dutch-flemish-art-history-chiaroscuro-art-theory-artistic-practice-netherlands-seventeenth-eighteenth-centuries-theorie-de-lart-1400/); en over [*reddering*](https://rkddb.rkd.nl/rkddb/digital_book/18750176_124_04_s002_text.pdf)
+- Franciscus Junius en Samuel van Hoogstraten, via Thijs Weststeijn, *The Sublime and the Beholder’s Share*, 2016
+- Johan Huizinga, historische sensatie: het korte gevoel het verleden rechtstreeks aan te raken
+- Mark Rothko, via The Marginalian en Apollo
+- T.J. Clark, *The Sight of Death*, 2006
+- Julian Hanich, *Watching a film with others*, 2014
+- Robert Farris Thompson, *An Aesthetic of the Cool*, 1973: koelte als ideaal, beheerst blijven midden in het vuur
+- Paul van Ostaijen, via de DBNL
+- Musée du Louvre, Reopening of the Newly Renovated Salle des États
+- Instituut voor de Nederlandse Taal, *Woorden voor Rembrandt*
+- Ulrike Kern, *Light and Shade in Dutch and Flemish Art*, 2014, via Historians of Netherlandish Art; en over *reddering*
 
 ## Onderzoek
 
-- Schindler, I. e.a. (2017). [Measuring aesthetic emotions](https://doi.org/10.1371/journal.pone.0178899). *PLOS ONE*, 12(6)
-- Schubert, E. (2024). [The Aesthetic Emotion Lexicon](https://doi.org/10.1177/02762374221143728). *Empirical Studies of the Arts*, 42(1)
-- Stamkou, E. e.a. (2024). [Emotional palette](https://doi.org/10.1038/s41598-024-69686-9). *Scientific Reports*, 14
-- Menninghaus, W. e.a. (2017). [The Distancing-Embracing model](https://www.cambridge.org/core/journals/behavioral-and-brain-sciences/article/distancingembracing-model-of-the-enjoyment-of-negative-emotions-in-art-reception/FAAF19734BAB559CD439BB46F8BDC571). *Behavioral and Brain Sciences*
-- Cleeremans, A. e.a. (2016). [What’s in a name?](https://ideas.repec.org/p/cor/louvrp/2859.html)
-- Meskin, A. e.a. (2013). *Mere Exposure to Bad Art*. *British Journal of Aesthetics*, via de [University of Leeds](https://www.leeds.ac.uk/news/article/3373/does-increased-exposure-to-a-piece-of-art-make-us-like-it-more)
-- Schoeller, F. e.a. (2025). [Repeated exposure decreases aesthetic chills likelihood but increases intensity](https://ideas.repec.org/a/plo/pone00/0300494.html). *PLOS ONE*
-- Margulis, E., [over herhaling in muziek](https://blog.oup.com/2014/01/music-repetition-neuroscience/), 2014
+- Schindler, I. e.a. (2017). Measuring aesthetic emotions. *PLOS ONE*, 12(6): een vragenlijst voor wat mensen bij kunst voelen
+- Schubert, E. (2024). The Aesthetic Emotion Lexicon. *Empirical Studies of the Arts*, 42(1): een woordenlijst uit honderd publicaties
+- Stamkou, E. e.a. (2024). Emotional palette. *Scientific Reports*, 14: een kaart van gevoelens die in elkaar overlopen
+- Menninghaus, W. e.a. (2017). The Distancing-Embracing model. *Behavioral and Brain Sciences*: kunst houdt nare gevoelens op afstand, en daarom kunnen we ze omarmen
+- Cleeremans, A. e.a. (2016). What’s in a name? Wat een naam doet met het oordeel over een schilderij
+- Meskin, A. e.a. (2013). *Mere Exposure to Bad Art*. *British Journal of Aesthetics*, via de University of Leeds: slechte kunst verliest bij herhaald kijken
+- Schoeller, F. e.a. (2025). Repeated exposure decreases aesthetic chills likelihood but increases intensity. *PLOS ONE*: kippenvel komt minder vaak terug, maar sterker
+- Margulis, E., over herhaling in muziek, 2014: wie een fragment opnieuw hoort, luistert er anders naar
 
 ## Woorden
 
-- [Etymologiebank](https://etymologiebank.nl), [Etymonline](https://www.etymonline.com), [Merriam-Webster](https://www.merriam-webster.com) en [Wiktionary](https://en.wiktionary.org)
-- P. Weiland, *Nederduitsch taalkundig woordenboek*, via de [DBNL](https://www.dbnl.org)
+- Etymologiebank, Etymonline, Merriam-Webster en Wiktionary
+- P. Weiland, *Nederduitsch taalkundig woordenboek*, via de DBNL
 - Vlaamse en Nederlandse taaltijdschriften via de DBNL, en Liddell en Scott voor het Grieks
