@@ -6,6 +6,10 @@ Sebastien Vanblaere
 Gent, 23 december 2026  
 Werkuitgave 6.4
 
+*Een onderzoek naar de menselijke kunstbeleving, ontstaan in een langdurige dialoog met kunstmatige intelligentie.*
+
+De oorspronkelijke vraagstelling, de artistieke leiding en de kritische keuzes berusten bij Sebastien Vanblaere. ChatGPT heeft substantieel bijgedragen aan het onderzoek, de ontwikkeling van begrippen, de literaire verbeelding en de formulering van de tekst.
+
 <a id="blad-2"></a>
 
 ## Inhoud

@@ -8,6 +8,12 @@ Wat heb ik aan een kunstwerk beleefd? En wat zou ik missen als het mij bespaard 
 
 Voor het antwoord heb ik soms aan één woord genoeg. Een enkele keer heb ik er een hele rij voor nodig, die ik liefst in één adem zou uitspreken. En soms moet er iemand naast mij komen staan.
 
+## Over het auteurschap
+
+Een onderzoek naar de menselijke kunstbeleving, ontstaan in een langdurige dialoog met kunstmatige intelligentie.
+
+De oorspronkelijke vraagstelling, de artistieke leiding en de kritische keuzes berusten bij Sebastien Vanblaere. ChatGPT heeft substantieel bijgedragen aan het onderzoek, de ontwikkeling van begrippen, de literaire verbeelding en de formulering van de tekst.
+
 ## Lezen
 
 - [Het volledige boek](lexicon_aestheticum.pdf) · 64 bladzijden
