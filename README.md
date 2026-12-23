@@ -1,34 +1,36 @@
 # Lexicon Aestheticum
 
-Een taal voor wat kunst met mij doet.
+*Wat ik niet had willen missen*
 
-*Geweldig* zegt hoe hard iets mij raakt en zwijgt over het hoe. Dit lexicon zoekt woorden die een gesprek beginnen: *daar* wat ik in een werk kan aanwijzen, *hier* wat het met mij doet.
+> De eerste keer heb ik in de stilte de muziek horen terugkomen. De tweede keer heb ik op een pianist zitten wachten.
 
-Elk vermoeden heeft een roepnaam en een wortelnaam. De roepnaam geeft een beeld. De wortelnaam zegt waar het vandaan komt.
+Wat heb ik aan een kunstwerk beleefd? En wat zou ik missen als het mij bespaard was gebleven?
 
-- **Dekenbruin** · *kleurentederheid*
-- **Stilrumoer** · *klankrust*
-- **Handwonder** · *tekenkunstongeloof*
-
-Elk woord leest als *het kan zijn dat*, nooit als *het is*.
+Voor het antwoord heb ik soms aan één woord genoeg. Een enkele keer heb ik er een hele rij voor nodig, die ik liefst in één adem zou uitspreken. En soms moet er iemand naast mij komen staan.
 
 ## Lezen
 
-- [lexicon_aestheticum.md](lexicon_aestheticum.md), hier op GitHub
-- [lexicon_aestheticum.pdf](lexicon_aestheticum.pdf)
-- [lexicon_aestheticum.docx](lexicon_aestheticum.docx)
+- [Het volledige boek](lexicon_aestheticum.pdf) · 64 bladzijden
+- [Lees hier op GitHub](lexicon_aestheticum.md)
+- [Bewerkbare uitgave](lexicon_aestheticum.docx) · Word
+- [Wat er te veel is](wat_er_te_veel_is.pdf) · vier bladzijden bij Cortázar, Rilke en Mondriaan
 
 ## Inhoud
 
-1. De vraag
-2. De grammatica
-3. De vermoedens
-4. De tijd van een ervaring
-5. Honderd woorden
-6. De randen
-7. Waarom ik blij ben dat ik het voel
-8. Besluit
+| | | Blz. |
+| --- | --- | ---: |
+| I | [Het traktaat](lexicon_aestheticum.md#blad-3) | 3 |
+| II | [De overgeleverde woorden](lexicon_aestheticum.md#blad-10) | 10 |
+| III | [De vermoedens](lexicon_aestheticum.md#blad-17) | 17 |
+| IV | [Proeven met de taal](lexicon_aestheticum.md#blad-31) | 31 |
+| V | [Voorgangers](lexicon_aestheticum.md#blad-39) | 39 |
+| Tegenstem | [Wat er te veel is](lexicon_aestheticum.md#blad-51) | 51 |
+| Slot | [Bij het weggaan](lexicon_aestheticum.md#blad-54) | 54 |
+| | [Register](lexicon_aestheticum.md#blad-55) | 55 |
+| | [Aantekeningen](lexicon_aestheticum.md#blad-57) | 57 |
 
-Versie 5.0, 23 december 2026
+De ik die hier spreekt, herinnert zich, veronderstelt en verzint. De gesprekken en de voorvallen zijn literaire proeven.
 
-Sebastien Vanblaere, [prjcts.be](https://prjcts.be)
+Werkuitgave 6.4 · Gent, 23 december 2026
+
+Sebastien Vanblaere · [prjcts.be](https://prjcts.be)
